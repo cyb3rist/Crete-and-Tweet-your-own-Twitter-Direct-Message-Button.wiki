@@ -1,2 +1,1 @@
 [Go to F.A.Q Page](https://github.com/cyb3rist/Crete-and-Tweet-your-own-Twitter-Direct-Message-Button/wiki/F.A.Q)
-[See Repo] (https://github.com/cyb3rist/Crete-and-Tweet-your-own-Twitter-Direct-Message-Button)
